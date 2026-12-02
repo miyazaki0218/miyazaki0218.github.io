@@ -187,6 +187,12 @@ a {
   background: var(--black);
 }
 
+.btn:disabled {
+  opacity: 0.5;
+  cursor: default;
+  pointer-events: none;
+}
+
 .message {
   min-height: 1.8em;
   margin-top: 12px;
